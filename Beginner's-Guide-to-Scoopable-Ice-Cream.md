@@ -98,3 +98,6 @@ By understanding these core concepts, you've unlocked the secret to making delic
    2. **Let the Numbers Be Your Guide:** Use FPDF/PAC to dial in your texture. Aim for a total score of 24-28 for dairy ice creams and 30-33 for sorbets to achieve permanent scoopability.
 
    3. **Balance Texture and Taste:** Use POD to manage sweetness. Cleverly combine sweeteners like Erythritol (high FPDF, low POD) and Xylitol (high FPDF, high POD) to create a dessert that is exactly as sweet and as scoopable as you want it to be.
+
+----
+💬 [Discuss this article, ask any questions you have, ...](https://github.com/jhermann/ice-creamery/discussions/1)
