@@ -1,5 +1,3 @@
-# A Beginner's Guide to Scoopable Ice Cream
-
 > The science of scoopable ice cream explained simply but also comprehensively.
 
 ## 1\. Introduction: The Magic of Creamy, Not Icy
