@@ -144,13 +144,13 @@ This section outlines the central, step-by-step process for all Ninja Creami pro
 
 ## 3.5 Stage 5: Post-Processing & Texture Refinement
 
-   1. It is normal for the initial spin to result in a crumbly or powdery texture. The standard corrective action is to use the **'Respin'** function one or more times until the desired creamy consistency is achieved.
+1. It is normal for the initial spin to result in a crumbly or powdery texture. The standard corrective action is to use the **'Respin'** function one or more times until the desired creamy consistency is achieved.
 
-   2. An icy ring often forms on the sides and bottom where the paddle cannot reach. This must be addressed _after_ the first main processing cycle is complete:
+1. An icy ring often forms on the sides and bottom where the paddle cannot reach. This must be addressed _after_ the first main processing cycle is complete:
 
-      * Run **cold tap water (20-25°C)** over the exterior walls of the tub for 15-30 seconds while continuously rotating it.
-      * ⚠️ **WARNING:** _Never_ use hot water. _Never_ run water on the tub _before_ the first spin. Doing so can cause the frozen block to loosen, which may lead to catastrophic damage to the machine's drive mechanism.
-      * Following the cold water rinse, perform a 'Respin' cycle (or a 'Mix-in' cycle for bases that are already soft and nearing a soft-serve consistency) to incorporate the slightly softened outer layer with minimal heat addition.
+   • Run **cold tap water (20-25°C)** over the exterior walls of the tub for 15-30 seconds while continuously rotating it.<br />
+   • ⚠️ **WARNING:** _Never_ use hot water. _Never_ run water on the tub _before_ the first spin. Doing so can cause the frozen block to loosen, which may lead to catastrophic damage to the machine's drive mechanism.<br />
+   • Following the cold water rinse, perform a 'Respin' cycle (or a 'Mix-in' cycle for bases that are already soft and nearing a soft-serve consistency) to incorporate the slightly softened outer layer with minimal heat addition.
 
 ## 3.6 Stage 6: Adding Mix-Ins
 
