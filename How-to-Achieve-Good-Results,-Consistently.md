@@ -12,9 +12,9 @@ A frozen dessert is considered sufficiently soft when approximately 65% of its w
 
 **Target PAC Ranges:**
 
-   * **Easily Scoopable Ice Cream (stored at -18°C):** PAC of 20-25
-   * **Standard Milk-Based Ice Creams:** PAC of 24-28
-   * **Sorbets:** PAC of 30-36
+* **Easily Scoopable Ice Cream (stored at -18°C):** PAC of 20-25
+* **Standard Milk-Based Ice Creams:** PAC of 24-28
+* **Sorbets:** PAC of 30-36
 
 ## 1.2 Potere Dolcificante (POD) / Sweetening Power
 
@@ -32,50 +32,73 @@ Ingredient selection in professional ice cream production extends beyond flavor;
 
 ## 2.1 Sweeteners & Freezing Point Modifiers
 
-* **Vegetable Glycerin (Glycerol):**
-    - **Function:** Serves multiple roles as a potent anti-freeze agent (FPDF of 3.7), a humectant that retains moisture, and an emulsifier. Its primary function is to prevent the formation of large ice crystals, ensuring a smoother, more scoopable final product.
-    - **Dosage:** 5-15g per 720g mix.
-* **Erythritol:**
-    - **Function:** A non-caloric sugar alcohol with a high FPDF (2.8) that contributes a distinct cooling mouthfeel.
-    - **Dosage:** 6.5-8% of the base.
-    - **Usage Notes:** Has a strong tendency to crystallize during long-term frozen storage, which can lead to a hard, gritty texture.
-    - **Mitigation:** To prevent crystallization, adhere to the following:        1. Keep erythritol content below 8% of the total base weight.        2. Incorporate a minimum of 0.05% of a stabilizer (e.g., Guar Gum, CMC).        3. Blend with at least 40% xylitol by weight.
-* **Xylitol:**
-    - **Function:** A sugar alcohol with a sweetness comparable to sucrose, a low glycemic index, and a high FPDF (2.2). It is effective in depressing the freezing point and can mitigate erythritol crystallization.
-* **Inulin:**
-    - **Function:** A polysaccharide that improves mouthfeel and stability. It forms a gel-like network that binds with water molecules, preventing them from forming large ice crystals and contributing to a creamier texture.
-    - **Dosage:** 10-20g per 720g mix.
-* **Alcohol (Ethanol):**
-    - **Function:** An extremely powerful freezing point depressant, with an FPDF of 7.4. Small amounts can significantly increase the softness and scoopability of the final product.
-* **Ultra-Sweet Fluids (Stevia, Sucralose):**
-    - **Function:** In their pure liquid form, these high-intensity sweeteners have no impact on the freezing point (PAC) or texture. This allows for precise adjustment of the overall sweetness (POD) of a base independently of its physical properties.
+**Vegetable Glycerin (Glycerol):**
+
+- **Function:** Serves multiple roles as a potent anti-freeze agent (FPDF of 3.7), a humectant that retains moisture, and an emulsifier. Its primary function is to prevent the formation of large ice crystals, ensuring a smoother, more scoopable final product.
+- **Dosage:** 5-15g per 720g mix.
+
+**Erythritol:**
+
+- **Function:** A non-caloric sugar alcohol with a high FPDF (2.8) that contributes a distinct cooling mouthfeel.
+- **Dosage:** 6.5-8% of the base.
+- **Usage Notes:** Has a strong tendency to crystallize during long-term frozen storage, which can lead to a hard, gritty texture.
+- **Mitigation:** To prevent crystallization, adhere to the following:
+    1. Keep erythritol content below 8% of the total base weight.
+    1. Incorporate a minimum of 0.05% of a stabilizer (e.g., Guar Gum, CMC).
+    1. Blend with at least 40% xylitol by weight.
+
+**Xylitol:**
+
+- **Function:** A sugar alcohol with a sweetness comparable to sucrose, a low glycemic index, and a high FPDF (2.2). It is effective in depressing the freezing point and can mitigate erythritol crystallization.
+
+**Inulin:**
+
+- **Function:** A polysaccharide that improves mouthfeel and stability. It forms a gel-like network that binds with water molecules, preventing them from forming large ice crystals and contributing to a creamier texture.
+- **Dosage:** 10-20g per 720g mix.
+
+**Alcohol (Ethanol):**
+
+- **Function:** An extremely powerful freezing point depressant, with an FPDF of 7.4. Small amounts can significantly increase the softness and scoopability of the final product.
+
+**Ultra-Sweet Fluids (Stevia, Sucralose):**
+
+- **Function:** In their pure liquid form, these high-intensity sweeteners have no impact on the freezing point (PAC) or texture. This allows for precise adjustment of the overall sweetness (POD) of a base independently of its physical properties.
 
 ## 2.2 Thickeners & Stabilizers (Hydrocolloids)
 
 Thickeners are natural hydrocolloids used to increase the viscosity and consistency of the base. They play a critical role in improving gelling, controlling ice crystal formation, and enhancing the overall texture and mouthfeel.
 
-* **Xanthan Gum (XG):**
-    - **Function:** Effective at room temperature. It exhibits a powerful synergistic interaction with Locust Bean Gum, forming a cold gel that significantly enhances texture. The effect is maximized at a 7:3 ratio of LBG to XG.
-    - **Usage Notes:** Must be blended thoroughly into liquids, preferably after being pre-mixed with other dry ingredients to prevent clumping.
-* **Guar Gum:**
-    - **Function:** A binding agent that creates a distinctly creamy mouthfeel. Often used in combination with Xanthan Gum at a 4:1 ratio (Guar:Xanthan).
-    - **Usage Notes:** Requires either heating to 80°C or a brief soaking period for full hydration.
-* **Locust Bean Gum (LBG):**
-    - **Function:** Acts as a thickener, stabilizer, and emulsifier.
-    - **Usage Notes:** Requires heating to 90°C for full hydration and activation of its gelling properties.
-* **Carboxymethyl Cellulose (CMC / Tylose Powder):**
-    - **Function:** A highly effective stabilizer that prevents ice crystal formation, resulting in a smoother final product. It also improves the base's resistance to melting.
-* **Tara Gum:**
-    - **Function:** An excellent alternative to Guar Gum that is noted for creating an even creamier mouthfeel.
-    - **Dosage:** 0.05-0.15% for ice cream and sorbet.
+**Xanthan Gum (XG):**
+
+- **Function:** Effective at room temperature. It exhibits a powerful synergistic interaction with Locust Bean Gum, forming a cold gel that significantly enhances texture. The effect is maximized at a 7:3 ratio of LBG to XG.
+- **Usage Notes:** Must be blended thoroughly into liquids, preferably after being pre-mixed with other dry ingredients to prevent clumping.
+
+**Guar Gum:**
+
+- **Function:** A binding agent that creates a distinctly creamy mouthfeel. Often used in combination with Xanthan Gum at a 4:1 ratio (Guar:Xanthan).
+- **Usage Notes:** Requires either heating to 80°C or a brief soaking period for full hydration.
+
+**Locust Bean Gum (LBG):**
+
+- **Function:** Acts as a thickener, stabilizer, and emulsifier.
+- **Usage Notes:** Requires heating to 90°C for full hydration and activation of its gelling properties.
+
+**Carboxymethyl Cellulose (CMC / Tylose Powder):**
+
+- **Function:** A highly effective stabilizer that prevents ice crystal formation, resulting in a smoother final product. It also improves the base's resistance to melting.
+
+**Tara Gum:**
+
+- **Function:** An excellent alternative to Guar Gum that is noted for creating an even creamier mouthfeel.
+- **Dosage:** 0.05-0.15% for ice cream and sorbet.
 
 ## 2.3 Emulsifiers
 
-   * **Glycerol Monostearate (GMS):**
+**Glycerol Monostearate (GMS):**
 
-      * **Function:** A primary emulsifier that adds body, creates a smooth texture by reducing ice crystal formation, and prevents the base from drying out.
-      * **Dosage:** Typically used at concentrations of 0.1% to 0.5% of the total mix.
-      * **Usage Notes:** GMS has a low HLB (Hydrophilic-Lipophilic Balance) value, meaning it is more oil-soluble. For optimal integration into a water-based solution, it should first be mixed with an oil or fat phase before being incorporated into the main liquid base.
+* **Function:** A primary emulsifier that adds body, creates a smooth texture by reducing ice crystal formation, and prevents the base from drying out.
+* **Dosage:** Typically used at concentrations of 0.1% to 0.5% of the total mix.
+* **Usage Notes:** GMS has a low HLB (Hydrophilic-Lipophilic Balance) value, meaning it is more oil-soluble. For optimal integration into a water-based solution, it should first be mixed with an oil or fat phase before being incorporated into the main liquid base.
 
 The strategic combination of these functional ingredients is executed through the standardized workflow detailed in the next section.
 
@@ -165,7 +188,19 @@ Selecting the correct processing mode is a critical step that directly influence
 
 > *Processing Mode Technical Specifications*
 
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+|**Processing Mode**|**Time Down \[s\]**|**Down \[rpm\]**|**Time Up \[s\]**|**Spin Up \[rpm\]**|
+| :--- | ---: | ---: | ---: | ---: |
+|Ice Cream|60|1200|35|450|
+|Lite Ice Cream|105|1790|40|1790|
+|Sorbet|105|1790|35|450|
+|Gelato|60|1200|35|450|
+|Milkshake|60|1790|5|450|
+|*Mix-in*|30|450|35|450|
+|*Re-Spin*|30|1200|35|1200|
+||*NC30x*||||
+|Smoothie Bowl|105|1790|40|1790|
+||*Deluxe*||||
+|Frozen Yogurt|150|1790|150|1790|
 
 Even with perfect formulation and strategic mode selection, processing issues can arise. The following section provides a guide to diagnosing and correcting these common problems.
 
@@ -173,7 +208,13 @@ Even with perfect formulation and strategic mode selection, processing issues ca
 
 Consistent quality control requires the ability to quickly diagnose and resolve common processing issues. This section serves as a practical, front-line guide for identifying defects and implementing standardized corrective procedures to maintain high production standards.
 
-!!!!!!!!!!!!!!!!!!!!!!!!!!
+|**Common Issue**|**Standard Corrective Procedure**|
+| :--- | :--- |
+|**Powdery or Crumbly Texture After First Spin**|This is a normal occurrence for many bases. The standard solution is to execute one or more **'Respin'** cycles until the desired creamy consistency is achieved.|
+|**Icy Ring on Sides and Bottom of Tub**|This is caused by the paddle's inability to reach the tub's edges. **After the first spin**, run cold tap water over the exterior of the tub for 15-30 seconds to slightly soften the icy layer. Then, perform a **'Respin'** or **'Mix-in'** cycle to fully incorporate it.|
+|**Base is Too Hard to be Scoopable**|This indicates a low Freezing Point Depression Factor (FPDF/PAC). For future batches, reformulate the base by increasing ingredients with high FPDF values, such as **vegetable glycerin, alcohol, xylitol, or erythritol**, ensuring the total PAC is within the target range (24-28 for ice cream).|
+|**Crystallization in Long-Term Storage**|This is often caused by erythritol. To prevent this, ensure erythritol content is below 8% of total weight and that the base includes at least 0.05% of a **stabilizer (e.g., CMC, Guar Gum)** or that the erythritol is blended with at least 40% **xylitol**.|
+|**Poor Integration of Fats (e.g., Nut Butters)**|This is an emulsification failure. Incorporate an emulsifier like **Glycerol Monostearate (GMS)** into the base. For best results, dissolve the GMS and nut butter in a heated portion of the base liquid before blending with other ingredients.|
 
 Implementing these SOPs, from foundational principles to troubleshooting, establishes a robust framework for consistent, high-quality production. For operations seeking to further enhance workflow efficiency, the use of standardized dry mixes, as detailed in the Appendix, is a recommended best practice.
 
