@@ -14,7 +14,7 @@ Think of the difference between a scoop of premium ice cream and a simple popsic
 
 To achieve this, we use a two-pronged scientific approach. The first and most powerful tool is **Freezing Point Depression**. This principle describes how adding certain soluble ingredients (like sugars and alcohols) to water makes it harder for the water molecules to organize themselves into a frozen, crystalline structure. These ingredients essentially get in the way, lowering the temperature at which the liquid freezes. This interference is crucial, as it keeps the ice cream base from freezing solid, ensuring it remains softer and more scoopable even at typical freezer temperatures.
 
-The Other Half of the Battle: Stabilizers and Emulsifiers
+### The Other Half of the Battle: Stabilizers and Emulsifiers
 
 While freezing point depression works through chemical means, the second part of our approach works physically. This is the role of stabilizers and emulsifiers.
 
