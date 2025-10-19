@@ -1,4 +1,15 @@
-# Techniques for Creating Swirls in Ice Cream
+**Contents**
+- [An Introduction to Variegation](#an-introduction-to-variegation)
+- [Fundamental Principles for Successful Swirls](#fundamental-principles-for-successful-swirls)
+- [Techniques for Incorporating Swirls](#techniques-for-incorporating-swirls)
+  - [Method 1: The Streaming and Folding Technique](#method-1-the-streaming-and-folding-technique)
+  - [Method 2: The Layering Technique](#method-2-the-layering-technique)
+- [Recommended Ingredients for Variegation](#recommended-ingredients-for-variegation)
+- [Troubleshooting Common Issues](#troubleshooting-common-issues)
+- [Practical Examples from Recipes](#practical-examples-from-recipes)
+  - [Chocolate Swirl Ice Cream](#chocolate-swirl-ice-cream)
+  - [Caramel or Fruit Swirl Ice Cream](#caramel-or-fruit-swirl-ice-cream)
+  - [Cheesecake Ice Cream](#cheesecake-ice-cream)
 
 ## An Introduction to Variegation
 

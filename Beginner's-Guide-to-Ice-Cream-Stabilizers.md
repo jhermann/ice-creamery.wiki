@@ -1,3 +1,27 @@
+**Contents**
+- [1. Introduction: What's a Stabilizer and Why Should I Care?](#1-introduction-whats-a-stabilizer-and-why-should-i-care)
+- [2. The Golden Rules: How to Use Any Stabilizer Correctly](#2-the-golden-rules-how-to-use-any-stabilizer-correctly)
+  - [Rule #1: Measure with Precision](#rule-1-measure-with-precision)
+  - [Rule #2: Mix with Dries First](#rule-2-mix-with-dries-first)
+- [3. Cold-Process Stabilizers](#3-cold-process-stabilizers)
+  - [Your Go-To Options](#your-go-to-options)
+  - [Comparative Snapshot](#comparative-snapshot)
+- [4. Hot-Process Stabilizers](#4-hot-process-stabilizers)
+  - [The Most Common Choices](#the-most-common-choices)
+- [5. How to Choose: A Simple Decision Guide](#5-how-to-choose-a-simple-decision-guide)
+- [6. Final Thoughts: Your Path to Creamier Ice Cream](#6-final-thoughts-your-path-to-creamier-ice-cream)
+  - [The Big Picture](#the-big-picture)
+  - [Your Starting Point](#your-starting-point)
+  - [The Importance of Aging](#the-importance-of-aging)
+  - [Conclusion: From Home Cook to Ice Cream Artisan](#conclusion-from-home-cook-to-ice-cream-artisan)
+- [Appendix: 5 Surprising Truths About Ice Cream Stabilizers](#appendix-5-surprising-truths-about-ice-cream-stabilizers)
+  - [1. The Difference Between Perfect and Ruined is Less Than a Gram](#1-the-difference-between-perfect-and-ruined-is-less-than-a-gram)
+  - [2. If You're Adding It Straight to Liquid, You're Wasting It](#2-if-youre-adding-it-straight-to-liquid-youre-wasting-it)
+  - [3. You Must Match Your Stabilizer to Your Recipe and Process](#3-you-must-match-your-stabilizer-to-your-recipe-and-process)
+  - [4. Processing Right Away is Robbing You of Texture](#4-processing-right-away-is-robbing-you-of-texture)
+  - [5. Stabilizers Cannot Fix a Fundamentally Unbalanced Recipe](#5-stabilizers-cannot-fix-a-fundamentally-unbalanced-recipe)
+
+
 # 1. Introduction: What's a Stabilizer and Why Should I Care?
 
 Have you ever followed an ice cream recipe to the letter, only to pull a container from the freezer that’s icy, gummy, sticky, or even sandy? The truth is, the secret to that perfectly smooth, creamy, and slow-melting texture often lies in an ingredient that professionals use but many home recipes omit: ice cream stabilizers.

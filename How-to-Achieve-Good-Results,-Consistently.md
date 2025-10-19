@@ -1,5 +1,26 @@
 This article provides a comprehensive set of standard operating procedures (SOPs) for producing high-quality, consistent frozen desserts using the Ninja Creami machine. It describes the process from base formulation to final processing and storage. Adherence to these guidelines is crucial for achieving batch-to-batch repeatability, optimal texture, and efficient quality control.
 
+**Contents**
+- [1 Foundational Principles of Creami Base Formulation](#1-foundational-principles-of-creami-base-formulation)
+  - [1.1 Potere Anti Congelante (PAC) / Freezing Point Depression Factor (FPDF)](#11-potere-anti-congelante-pac--freezing-point-depression-factor-fpdf)
+  - [1.2 Potere Dolcificante (POD) / Sweetening Power](#12-potere-dolcificante-pod--sweetening-power)
+  - [1.3 Milk Solids Non-Fat (MSNF)](#13-milk-solids-non-fat-msnf)
+- [2 Ingredient Dossier: Functional Roles and Best Practices](#2-ingredient-dossier-functional-roles-and-best-practices)
+  - [2.1 Sweeteners \& Freezing Point Modifiers](#21-sweeteners--freezing-point-modifiers)
+  - [2.2 Thickeners \& Stabilizers (Hydrocolloids)](#22-thickeners--stabilizers-hydrocolloids)
+  - [2.3 Emulsifiers](#23-emulsifiers)
+- [3 Standard Operating Procedure: The Core Workflow](#3-standard-operating-procedure-the-core-workflow)
+  - [3.1 Stage 1: Base Formulation \& Preparation](#31-stage-1-base-formulation--preparation)
+  - [3.2 Stage 2: Freezing](#32-stage-2-freezing)
+  - [3.3 Stage 3: Pre-Processing Checks](#33-stage-3-pre-processing-checks)
+  - [3.4 Stage 4: Initial Processing](#34-stage-4-initial-processing)
+  - [3.5 Stage 5: Post-Processing \& Texture Refinement](#35-stage-5-post-processing--texture-refinement)
+  - [3.6 Stage 6: Adding Mix-Ins](#36-stage-6-adding-mix-ins)
+  - [3.7 Stage 7: Storage \& Serving](#37-stage-7-storage--serving)
+- [4 Strategic Machine Operation: Processing Modes](#4-strategic-machine-operation-processing-modes)
+- [5 Quality Control and Troubleshooting Guide](#5-quality-control-and-troubleshooting-guide)
+- [Appendix: Standardized Dry Mix Formulations for Efficiency](#appendix-standardized-dry-mix-formulations-for-efficiency)
+
 # 1 Foundational Principles of Creami Base Formulation
 
 A strategic understanding of the scientific principles behind ice cream formulation is paramount. Mastering these core concepts is the key to elevating production from simple recipes to consistent, professional-quality output. This knowledge enables systematic troubleshooting, precise texture control, and the development of custom recipes that meet exacting standards for scoopability, sweetness, and mouthfeel.

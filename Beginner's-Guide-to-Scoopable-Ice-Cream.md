@@ -1,5 +1,14 @@
 > The science of scoopable ice cream explained simply but also comprehensively.
 
+**Contents**
+- [1. Introduction: The Magic of Creamy, Not Icy](#1-introduction-the-magic-of-creamy-not-icy)
+- [2. The Quest for Creaminess: Taming Ice Crystals](#2-the-quest-for-creaminess-taming-ice-crystals)
+  - [The Other Half of the Battle: Stabilizers and Emulsifiers](#the-other-half-of-the-battle-stabilizers-and-emulsifiers)
+- [3. Your Secret Weapon: Freezing Point Depression (FPDF / PAC)](#3-your-secret-weapon-freezing-point-depression-fpdf--pac)
+- [4. The Sweetness Factor: Balancing Taste with POD](#4-the-sweetness-factor-balancing-taste-with-pod)
+- [5. Putting It All Together: A Recipe Case Study](#5-putting-it-all-together-a-recipe-case-study)
+- [6. Your Path to Perfect Ice Cream](#6-your-path-to-perfect-ice-cream)
+
 ## 1\. Introduction: The Magic of Creamy, Not Icy
 
 Have you ever wondered why homemade ice cream isn't just a solid, icy block of frozen milk? The difference between a creamy, delicious scoop and a hard, crystallized brick lies in the fascinating science of ice crystal formation. The secret to success is controlling those crystals.
