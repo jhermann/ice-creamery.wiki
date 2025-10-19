@@ -52,13 +52,13 @@ To achieve these targets, specific ingredients with high anti-freezing power mus
 > *Key Ingredients for Lowering the Freezing Point*
 
 |Ingredient| FPDF/PAC |
-| :--- | :--- |
+| ---: | :--- |
 |Ethanol (Alcohol)|7.4|
 |Salt|5.9|
 |Vegetable Glycerin|3.7|
 |Erythritol|2.8|
 |Xylitol|2.2|
-|Fructose / Dextrose|1.9|
+|Fructose incl. HFCS / Dextrose / Honey / Allulose|1.9|
 |Sucrose (Table Sugar)|1.0|
 
 It's important to note that ultra-sweet liquids like sucralose and stevia have **no effect** on the freezing point because they lack the necessary mass to interfere with ice crystal formation. While they add sweetness, they don't contribute to texture. This brings us to the second critical concept: balancing texture with taste.
@@ -74,7 +74,7 @@ Let's compare some of the common sweeteners used in many recipes.
 > *Sweeteners: Balancing Sweetness (POD) and Texture (FPDF)*
 
 |Sweetener|Sweetness Score (POD)|Anti-Freezing Power (FPDF)|
-| :--- | :--- | :--- |
+| ---: | :--- | :--- |
 |Xylitol|100% (as sweet as sugar)|2.2|
 |Sucrose (Table Sugar)|100% (the baseline)|1.0|
 |Erythritol|75% (less sweet than sugar)|2.8|
