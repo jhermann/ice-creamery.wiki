@@ -55,7 +55,7 @@ Xanthan gum is your go-to stabilizer for any recipe involving acidic ingredients
 * **Activation:** Hydrates completely and effectively in cold temperatures, no heat required.
 * **Warning:** It is incredibly strong. Using even a tiny bit too much can quickly result in an unpleasant slimy mouth feel. Measure with extreme care.
 
-# Comparative Snapshot
+## Comparative Snapshot
 
 |**Stabilizer**|**When to Use It**|
 | :-- | :-- |
