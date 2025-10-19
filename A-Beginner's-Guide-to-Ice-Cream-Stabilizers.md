@@ -1,5 +1,3 @@
-# A Beginner's Guide to Ice Cream Stabilizers
-
 # 1. Introduction: What's a Stabilizer and Why Should I Care?
 
 If you've ever made homemade ice cream that turned into an icy, hard-to-scoop block after a few days, you've experienced why stabilizers are so important. In simple terms, ice cream stabilizers are ingredients that help you control the water in your ice cream base, leading to a much better final product.
@@ -59,10 +57,10 @@ Xanthan gum is your go-to stabilizer for any recipe involving acidic ingredients
 
 # Comparative Snapshot
 
-|Stabilizer|When to Use It|
+|**Stabilizer**|**When to Use It**|
 | :-- | :-- |
-|**Guar Gum**|For non-acidic, no-cook recipes. A great, affordable all-rounder.|
-|**Xanthan Gum**|The essential choice for acidic recipes like lemon sorbet or pineapple ice cream.|
+|*Guar Gum*|For non-acidic, no-cook recipes. A great, affordable all-rounder.|
+|*Xanthan Gum*|The essential choice for acidic recipes like lemon sorbet or pineapple ice cream.|
 
 These no-cook options are convenient, but for traditional, custard-style ice creams, you'll need a stabilizer that can handle the heat.
 
