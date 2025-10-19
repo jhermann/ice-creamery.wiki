@@ -1,5 +1,4 @@
-[🏠](https://github.com/jhermann/ice-creamery/wiki)
-[🍨](https://jhermann.github.io/ice-creamery/)
+# [🏠](https://github.com/jhermann/ice-creamery/wiki) [🍨](https://jhermann.github.io/ice-creamery/)
 
 **🔗 Links**
 
