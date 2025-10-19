@@ -139,11 +139,11 @@ Stabilizers are not a shortcut, but a powerful tool for those who want to achiev
 
 ## 1. The Difference Between Perfect and Ruined is Less Than a Gram
 
-The first and most important rule of stabilizers is that they are used in incredibly small quantities. A typical dosage is between 0.1% and 0.5% of the total weight of your recipe. This level of precision is non-negotiable. Using even a fraction of a gram too much won't just make your ice cream a little thick—it can completely ruin the batch, turning it into an unpleasant, slimy, or gummy mess.
+The first and most important rule of stabilizers is that they are used in incredibly small quantities. A typical dosage is between 0.1% and 0.5% of the total weight of your recipe. This level of precision is non-negotiable. Using even a fraction of a gram too much won't just make your ice cream a little thick — it can completely ruin the batch, turning it into an unpleasant, slimy, or gummy mess.
 
->⚠️ The dramatic effect of a tiny measurement error cannot be overstated:
+>⚠️ **The dramatic effect of a tiny measurement error cannot be overstated**
 > 
-> If you need your recipe [that] needs one gram of xanthan gum and you measure that by a teaspoon then even if you are half a gram out that will be the difference between your ice cream being really nice texture with good longevity and excellent mouth feel and super gummy slightly slimy and really quite unpleasant to eat.
+> If your recipe needs one gram of xanthan gum and you measure that with a teaspoon, then even if you are half a gram off that will be the difference between your ice cream having a really nice texture with good longevity and excellent mouth feel vs. being super gummy, slightly slimy, and really quite unpleasant to eat.
 
 For this reason, a simple kitchen scale isn't enough. The single most important tool for anyone serious about using stabilizers is a jeweler's scale (or micro-scale), which measures in hundredths of a gram. They can be purchased for under $10 and are a small investment for guaranteed results.
 
