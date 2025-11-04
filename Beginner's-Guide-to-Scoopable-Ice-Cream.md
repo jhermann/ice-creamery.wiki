@@ -108,5 +108,8 @@ By understanding these core concepts, you've unlocked the secret to making delic
 
    3. **Balance Texture and Taste:** Use POD to manage sweetness. Cleverly combine sweeteners like Erythritol (high FPDF, low POD) and Xylitol (high FPDF, high POD) to create a dessert that is exactly as sweet and as scoopable as you want it to be.
 
+See [Ice Cream Calculators](https://jhermann.github.io/ice-creamery/info/web-resources/#ice-cream-calculators)
+for a list of tools and web sites that help with these tasks.
+
 ----
 💬 [Discuss this article, ask any questions you have, ...](https://github.com/jhermann/ice-creamery/discussions/1)
