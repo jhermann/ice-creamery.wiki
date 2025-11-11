@@ -1,6 +1,5 @@
-# Professional Guide to Ice Cream Stabilization<!-- omit in toc -->
-
-**Index**
+<!-- # Professional Guide to Ice Cream Stabilization omit in toc -->
+**Contents**
 - [1 The Role and Importance of Stabilizers in Ice Cream Production](#1-the-role-and-importance-of-stabilizers-in-ice-cream-production)
 - [2 Foundational Best Practices for Stabilizer Incorporation](#2-foundational-best-practices-for-stabilizer-incorporation)
   - [2.1 Precision is Paramount: The Principle of Accurate Measurement](#21-precision-is-paramount-the-principle-of-accurate-measurement)
