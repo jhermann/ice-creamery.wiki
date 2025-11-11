@@ -92,8 +92,8 @@ The difference between a base churned immediately after cooling and one aged ove
 
 Selecting the appropriate stabilizer depends entirely on the recipe's characteristics—such as acidity, fat content, and desired process—as well as the specific textural outcome you wish to achieve. The following table serves as a quick-reference guide for some of the most common hydrocolloids used in ice cream production.
 
-|Stabilizer|Process Type|Typical Dosage|Hydration Temp (°C)|Hold Time|<nobr>Key Characteristics & Best Use Cases</nobr>|
-| :--- | :--: | :--- | :--- | :--- | :--------- |
+|**Stabilizer**|**Process Type**|**Typical Dosage**|**Hydration Temp (°C)**|**Hold Time**|**Key Characteristics & Best Use Cases**|
+| :--- | :--: | :--- | :--- | :--- | :-------------------- |
 |**Guar Gum**|Cold|0.1% +|50-60°C (or \~10°C over extended time)|None specified|Excellent for increasing viscosity. Ineffective in highly acidic recipes. Very cost-effective. Works in synergy with locust bean gum.|
 |**Xanthan Gum**|Cold|Typically < 0.1% (less than Guar Gum)|Low Temp|None specified|Very strong thickener. Ideal for acidic recipes (e.g., citrus sorbets). Overuse can cause a slimy texture. Synergistic with tara gum.|
 |**Locust Bean Gum**|Hot|0.2% - 0.3%|80-90°C|None specified|Forms a gel, creating a desirable elastic texture. Works in synergy with guar gum and carrageenan for superior results.|
