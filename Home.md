@@ -6,4 +6,5 @@
  * [[Beginner's Guide to Scoopable Ice Cream]]
  * [[Beginner's Guide to Ice Cream Stabilizers]]
  * [[Professional Guide to Ice Cream Stabilization]]
+ * [[How to Achieve Good Results, Consistently]]
  * [[Techniques for Creating Swirls in Ice Cream]]

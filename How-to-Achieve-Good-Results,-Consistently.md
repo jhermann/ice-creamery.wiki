@@ -56,7 +56,7 @@ Ingredient selection in professional ice cream production extends beyond flavor;
 **Vegetable Glycerin (Glycerol):**
 
 - **Function:** Serves multiple roles as a potent anti-freeze agent (FPDF of 3.7), a humectant that retains moisture, and an emulsifier. Its primary function is to prevent the formation of large ice crystals, ensuring a smoother, more scoopable final product.
-- **Dosage:** 5-15g per 720g mix.
+- **Dosage:** 5-15g per 680g mix.
 
 **Erythritol:**
 
@@ -75,7 +75,7 @@ Ingredient selection in professional ice cream production extends beyond flavor;
 **Inulin:**
 
 - **Function:** A polysaccharide that improves mouthfeel and stability. It forms a gel-like network that binds with water molecules, preventing them from forming large ice crystals and contributing to a creamier texture.
-- **Dosage:** 10-20g per 720g mix.
+- **Dosage:** 10-20g per 680g mix.
 
 **Alcohol (Ethanol):**
 
@@ -96,7 +96,7 @@ Thickeners are natural hydrocolloids used to increase the viscosity and consiste
 
 **Guar Gum:**
 
-- **Function:** A binding agent that creates a distinctly creamy mouthfeel. Often used in combination with Xanthan Gum at a 4:1 ratio (Guar:Xanthan).
+- **Function:** A binding agent that creates a distinctly creamy mouthfeel. Often used in combination with Xanthan Gum at a 3:1 ratio (Guar:Xanthan).
 - **Usage Notes:** Requires either heating to 80°C or a brief soaking period for full hydration.
 
 **Locust Bean Gum (LBG):**
@@ -129,15 +129,17 @@ This section outlines the central, step-by-step process for all Ninja Creami pro
 
 ## 3.1 Stage 1: Base Formulation & Preparation
 
+This is for cold bases. With other gums, and when you use GMS, it is necessary to heat parts of the liquid ingredients to 60–90°C and then dissolve and hydrate those ingredients that need the heat to fully reach their potential.
+
    1. Place the Ninja Creami tub on a calibrated kitchen scale. Accurately weigh all wet ingredients directly into the tub, using the tare function after each addition.
 
-   2. In a separate bowl, weigh and combine all dry ingredients. This includes sweeteners, protein powders, stabilizers (e.g., ICSv2, Salty Stability), and thickeners.
+   2. In a separate bowl, weigh and combine all dry ingredients. This includes sweeteners, protein powders, stabilizers, and thickeners.
 
    3. **Critical Step:** Thoroughly mix the combined dry ingredients with a whisk _before_ adding them to the liquids. This step is essential to prevent the clumping of hydrocolloids like Xanthan Gum, ensuring even dispersion.
 
    4. Pour the dry ingredient mixture into the wet ingredients within the Creami tub. Immediately use an immersion blender at high speed to homogenize the mixture.
 
-   5. Blend for 1-2 minutes. This duration is critical to ensure that all hydrocolloid-based thickeners and stabilizers (e.g., Xanthan Gum, Guar Gum) are fully hydrated and activated, which is essential for preventing ice crystal growth during freezing.
+   5. Blend for about 30 seconds, wait 2 minutes for hydration, blend again for 15 seconds>. This sequence is critical to ensure that all hydrocolloid-based thickeners and stabilizers (e.g., Xanthan Gum, Guar Gum) are fully hydrated and activated, which is essential for preventing ice crystal growth during freezing.
 
    6. Add any remaining liquids required to bring the base level to the MAX fill line on the tub. Stir gently with a spoon to combine.
 
@@ -145,7 +147,7 @@ This section outlines the central, step-by-step process for all Ninja Creami pro
 
    1. Securely fasten the lid onto the tub.
 
-   2. Place the tub on a perfectly level surface inside a freezer set to a target temperature of -18°C (-0.4°F) or lower. Freeze for a minimum of 24 hours to ensure the entire block is solidly frozen.
+   2. Place the tub on a perfectly level surface inside a freezer set to a target temperature of -18°C (0°F) or lower. Freeze for a minimum of 24 hours to ensure the entire block is solidly frozen.
 
 ## 3.3 Stage 3: Pre-Processing Checks
 
@@ -169,7 +171,7 @@ This section outlines the central, step-by-step process for all Ninja Creami pro
 
 1. An icy ring often forms on the sides and bottom where the paddle cannot reach. This must be addressed _after_ the first main processing cycle is complete:
 
-   • Run **cold tap water (20-25°C)** over the exterior walls of the tub for 15-30 seconds while continuously rotating it.<br />
+   • Run **cold tap water (20–25°C)** over the exterior walls of the tub for 15-30 seconds while continuously rotating it.<br />
    • ⚠️ **WARNING:** _Never_ use hot water. _Never_ run water on the tub _before_ the first spin. Doing so can cause the frozen block to loosen, which may lead to catastrophic damage to the machine's drive mechanism.<br />
    • Following the cold water rinse, perform a 'Respin' cycle (or a 'Mix-in' cycle for bases that are already soft and nearing a soft-serve consistency) to incorporate the slightly softened outer layer with minimal heat addition.
 
