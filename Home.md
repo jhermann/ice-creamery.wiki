@@ -8,3 +8,4 @@
  * [[Professional Guide to Ice Cream Stabilization]]
  * [[How to Achieve Good Results, Consistently]]
  * [[Techniques for Creating Swirls in Ice Cream]]
+ * [[CREAMi DELUXE NC501 Safety and Operation Guide]]
