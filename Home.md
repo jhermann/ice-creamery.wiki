@@ -1,5 +1,10 @@
 # Welcome to the *Ice Creamery* wiki!
 
+## Info Graphics
+
+ * [The Ultimate Guide to Crafting Creami Delights](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/info-graphics.png)
+ * [The Science of Smooth](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/info-graphics-szabilizers.png) (Stabilizers)
+
 ## Knowledge Base
 
  * The [Info section](https://jhermann.github.io/ice-creamery/info/) of the web site.
