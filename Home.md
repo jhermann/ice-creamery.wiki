@@ -3,7 +3,7 @@
 ## Info Graphics
 
  * [The Ultimate Guide to Crafting Creami Delights](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/info-graphics.png)
- * [The Science of Smooth](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/info-graphics-szabilizers.png) (Stabilizers)
+ * [The Science of Smooth](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/info-graphics-stabilizers.png) (Stabilizers)
 
 ## Knowledge Base
 
