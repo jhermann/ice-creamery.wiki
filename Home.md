@@ -13,6 +13,7 @@
  * The [Info section](https://jhermann.github.io/ice-creamery/info/) of the web site.
  * [[Beginner's Guide to Scoopable Ice Cream]]
  * [[Beginner's Guide to Ice Cream Stabilizers]]
+ * [[Beginner's Guide to Creamy Vegan Ice Cream]]
  * [[Professional Guide to Ice Cream Stabilization]]
  * [[How to Achieve Good Results, Consistently]]
  * [[Techniques for Creating Swirls in Ice Cream]]
