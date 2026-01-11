@@ -195,6 +195,6 @@ Resting your ice cream base in the refrigerator overnight does two things. First
 
 It’s a common myth that if your ice cream is freezing rock-hard, adding a stabilizer will magically fix it. This is false. Stabilizers are a tool for refinement, not a crutch for a bad formula.
 
-The root cause of overly hard ice cream is an imbalanced recipe — specifically, an incorrect ratio of water to sugars, fats, and other solids. The sweet is achieved when that balanced recipe includes the correct, tiny amount of stabilizer to control the free water without creating gumminess.
+The root cause of overly hard ice cream is an imbalanced recipe — specifically, an incorrect ratio of water to sugars, fats, and other solids. The sweet spot is achieved when that balanced recipe includes the correct, tiny amount of stabilizer to control the free water without creating gumminess.
 
 A stabilizer's job is to manage the water that is correctly present in a balanced recipe, reducing ice crystal size and improving longevity. It cannot fix a recipe that is fundamentally flawed from the start.
