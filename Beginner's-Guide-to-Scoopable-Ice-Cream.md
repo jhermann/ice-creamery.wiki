@@ -111,5 +111,7 @@ By understanding these core concepts, you've unlocked the secret to making delic
 See [Ice Cream Calculators](https://jhermann.github.io/ice-creamery/info/web-resources/#ice-cream-calculators)
 for a list of tools and web sites that help with these tasks.
 
+Also check out my recipes tagged as [Scoopable](https://jhermann.github.io/ice-creamery/tags/#tag:scoopable).
+
 ----
 💬 [Discuss this article, ask any questions you have, ...](https://github.com/jhermann/ice-creamery/discussions/1)
