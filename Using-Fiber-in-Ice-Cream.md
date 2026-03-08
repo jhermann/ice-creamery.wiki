@@ -14,7 +14,7 @@
 
 ## Motivation and summary
 
-Fibers in ice cream deliver two advanatages:
+Fibers in ice cream deliver two advantages:
 
 1. nutritional improvements (gut health, blood sugar control, disease risk reduction), and
 2. functional boosts like creamier texture, slower melting and fat replacement, making indulgent treats healthier without sacrificing enjoyment.
