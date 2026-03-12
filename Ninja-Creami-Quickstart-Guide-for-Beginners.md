@@ -8,6 +8,9 @@
   - [Standard Dairy Methodology](#standard-dairy-methodology)
   - [High-Protein/Low-Sugar Variation](#high-proteinlow-sugar-variation)
   - [Fiber-Focused (Clean-Label) Approach](#fiber-focused-clean-label-approach)
+- [Mix-ins and Toppings](#mix-ins-and-toppings)
+  - [Things to Avoid as Mix-ins](#things-to-avoid-as-mix-ins)
+  - [Classic Combinations](#classic-combinations)
 - [Troubleshooting](#troubleshooting)
   - [Texture Problems](#texture-problems)
   - [Machine Errors](#machine-errors)
@@ -51,6 +54,47 @@ Mix protein powder (e.g. chocolate peanut butter), almond milk, coconut cream, a
 
 ### Fiber-Focused (Clean-Label) Approach
 Incorporate 1–3% fibers (acacia for creaminess, citrus for binding, inulin for meltdown control) in low-fat bases. Age 12–48 hours in the fridge to hydrate fibers fully, freeze flat, process with *Sorbet* then *Ice Cream*, and refreeze 4–6 hours — best for palatable high-fiber everyday recipes.
+
+## Mix-ins and Toppings
+
+You add mix-ins *inside* the pint with the *Mix‑In* program, and toppings *on top* after spinning. Think of mix-ins as part of the ice cream matrix and toppings as the final garnish.
+
+Ask the most basic questions first:
+
+- “Will this stay distinct if the paddle hits it?” → Good mix‑in.
+- “Is this sticky, liquid, or very wet?” → Make it a topping instead.
+
+**Mix-ins**
+
+Solid pieces (2–4 tbsp) you drop into either a well in the center of the processed pint, or one to several off-center holes for better distribution, always going down to the bottom. Then run the Mix‑In cycle *last*.
+
+Examples:
+
+- Dry, firm, chunky: chocolate chips, chopped chocolate bars, crushed cookies, nuts, candy pieces, pretzels, dry cereal, frozen fruit pieces.
+- *Size:* roughly chocolate-chip to small-walnut size so they distribute but don’t vanish.
+
+**Toppings**
+
+Anything you sprinkle or drizzle on after spinning (sauces, syrups, extra crunch, fresh fruit).
+
+Examples:
+
+- *Sauces:* hot fudge, caramel, fruit sauces, or sugar‑free syrups go on after spinning so they stay fluid and don’t smear inside the pint.
+- *Fresh elements:* fresh berries, banana slices, or citrus segments are better as toppings than mix-ins to avoid ice crystallization and dilution.
+- *Crunch:* extra nuts, granola, cookie crumbs, cereal, cacao nibs, or a crushed Oreo on top give a clean texture contrast and are easy to dose for macros.
+
+Toppings also make it easier to consume only part of your pint if you later need to respin, because that will typically atomize any mix-ins you added with initial processing.
+
+### Things to Avoid as Mix-ins
+- *Very sticky or gooey:* caramel sauce, chocolate sauce, nut butters — they just smear on the wall and don’t mix well.
+- *Fresh, juicy fruit:* can water down the base; use frozen or freeze-dried fruit instead if you want fruit chunks.
+
+### Classic Combinations
+- *“Cookie dough blizzard”:* vanilla or chocolate base + chunks of (protein) cookie dough, plus mini chocolate chips as mix‑ins.
+- *Cookies & cream:* vanilla/protein base + crushed Oreos/Biscoff as mix‑ins; extra cookie crumbs as topping.
+- *Rocky road:* chocolate base + marshmallows and nuts as mix‑ins; chocolate sauce drizzle on top.
+- *Peanut butter cup:* chocolate base + PB cups as mix-ins; peanut butter and fudge drizzle as toppings.
+- *Salty crunch:* vanilla or caramel base + mini pretzels or cone pieces as mix‑ins; nuts or cacao nibs on top.
 
 ## Troubleshooting
 
