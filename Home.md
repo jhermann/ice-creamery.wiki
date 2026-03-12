@@ -19,4 +19,5 @@
  * [[Techniques for Creating Swirls in Ice Cream]]
  * [[Using Fiber in Ice Cream]]
  * [[Example for Modifying a Recipe Using an AI Chat]]
+ * [[Ninja Creami Quickstart Guide for Beginners]]
  * [[CREAMi DELUXE NC501 Safety and Operation Guide]]
