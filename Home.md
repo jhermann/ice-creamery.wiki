@@ -20,4 +20,5 @@
  * [[Using Fiber in Ice Cream]]
  * [[Example for Modifying a Recipe Using an AI Chat]]
  * [[Ninja Creami Quickstart Guide for Beginners]]
+ * [[Ninja Creami Ingredient Swapping Guide]]
  * [[CREAMi DELUXE NC501 Safety and Operation Guide]]
