@@ -22,7 +22,7 @@
 The *Ninja Creami* ice cream lifecycle transforms liquid bases into creamy treats through freezing, processing, and optional storage steps. Aging in the fridge enhances texture by allowing proteins to hydrate, while refreezing creates scoopable consistency post-processing.
 
 ### Base Preparation
-Mix ingredients like milk, cream, sugar, and stabilizers (e.g. pudding mix or protein powder) until smooth using a (stick) blender. For optimal results, refrigerate the base for 4-16 hours to age it — this hydrates milk proteins and gums for a thicker, creamier final product.
+Mix ingredients like milk, cream, sugar, and stabilizers (e.g. pudding mix or protein powder) until smooth using a (stick) blender. For optimal results, refrigerate the base for 4–16 hours to age it — this hydrates milk proteins and gums for a thicker, creamier final product.
 
 ### Freezing
 Pour the base into a Creami pint up to the fill line, and freeze on a flat shelf for 24 hours between -12°C and -20°C (typically -18°C). This solidifies the mixture fully, preventing icy results during processing.
@@ -31,11 +31,11 @@ Pour the base into a Creami pint up to the fill line, and freeze on a flat shelf
 Remove the pint and do scrape test to ensure suitable consistency, install in the Creami, and select your processing mode. Re-spin as needed, for a smooth texture. Optionally run the sides under warm water *after* the 1st spin, and scrape-down the sides with a long and slim silicone spatula.
 
 ### Serving and Storage
-Serve immediately for soft-serve texture. For firmer scoops, level leftovers in the pint, and refreeze lid on 2–5 hours—add glycerin or fats beforehand for better scoopability without large ice crystals.
+Serve immediately for soft-serve texture. For firmer scoops, level leftovers in the pint, and refreeze lid on 2–5 hours — add glycerin or fats beforehand for better scoopability without large ice crystals.
 
 ## Handling of Different Base Types
 
-| Methodology | Aging Time | Processing | Refreezing |
+| **Methodology** | **Aging Time** | **Processing** | **Refreezing** |
 |-------------|------------|------------------|--------------|
 | Standard Dairy | 4–24 hrs fridge | Ice Cream + respin | 2–4 hrs |
 | High-Protein  | 2–12 hrs optional | Lite Ice Cream | 2–5 hrs |
@@ -60,7 +60,7 @@ Here are some troubleshooting tips to fix common texture and machine issues. Thi
 
 ### Texture Problems
 
-| Issue | Quick Fix | Prevention |
+| **Issue** | **Quick Fix** | **Prevention** |
 |------|-----------|------------|
 | Powdery | Compact down or add liquid + respin | More fat/sugar/fibers |
 | Icy post-refreeze | Glycerin + level/refreeze | Stabilizers in base |
@@ -72,7 +72,7 @@ Post-refreeze not scoopable? Incorporate 1–3 tsp glycerin or more stabilizers 
 
 ### Machine Errors
 
-| Breakdown | Cause | DIY Fix | When to Warranty |
+| **Breakdown** | **Cause** | **DIY Fix** | **When to Warranty** |
 |-----------|-------|---------|------------------|
 | E1 Overheat | Dense pint | Reset + flatten | Frequent |
 | Stuck Blade | Ice/magnet fail | Clean/replace magnet | Won't respin |
