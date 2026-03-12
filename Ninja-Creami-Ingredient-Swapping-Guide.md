@@ -145,8 +145,6 @@ When you swap *any* of the four classes, walk through:
 4. **Emulsifier load**
    - In Creami, start with “implicit” emulsifiers (proteins) and only bring in lecithin/E473 when going very low-fat or vegan, or when you care about refrozen scoopability.
 
-If you share one of your standard Creami base formulas (grams per pint) I can give you a concrete “translation table” like “Fairlife + sucrose + xanthan → almond milk + allulose + xanthan+LBG+E473” with exact gram swaps and estimated PAC.
-
 ## Sources
 
 - [Best non dairy milks for creami?](https://www.reddit.com/r/ninjacreami/comments/144rjpc/best_non_dairy_milks_for_creami/)
