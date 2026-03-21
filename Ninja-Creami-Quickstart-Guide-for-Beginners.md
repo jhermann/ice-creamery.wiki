@@ -144,3 +144,8 @@ Always level frozen surface (scrape bumps). Start with *Lite Ice Cream* cycle fo
 
 ### Storage and Checks
 Store dry in cool area; unplug when not in use. Monthly: Check spline/gear for residue (clean if slippery), test magnet grip on blade. Use warranty for smoke/sparks/motor failure — often from uneven pints.
+
+## Further Reading
+* [Creami Don'ts](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#creami-donts) (What to avoid)
+* [Essential Ingredients & Tools](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#essential-ingredients-tools)
+* More [Ingredients](https://jhermann.github.io/ice-creamery/info/recipe-guide/#ingredients)
