@@ -7,6 +7,7 @@
  * [The Science of Smooth](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/info-graphics-stabilizers.png) (Stabilizers)
  * [The Emulsifier Effect: The Science of Perfectly Creamy Ice Cream](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/info-graphics-emulsifiers.png)
  * [A Guide to Vegan Gelato & Sorbets](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/info-graphics-vegan.png)
+ * ['CREAMi Lab' Mind Map](https://github.com/jhermann/ice-creamery/blob/main/assets/Mindmap-Creami-Lab.png?raw=true)
 
 ## Knowledge Base
 
