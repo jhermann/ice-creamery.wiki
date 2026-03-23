@@ -76,6 +76,8 @@ Examples:
 - Dry, firm, chunky: chocolate chips, chopped chocolate bars, crushed cookies, nuts, candy pieces, pretzels, dry cereal, frozen fruit pieces.
 - *Size:* roughly chocolate-chip to small-walnut size so they distribute but don’t vanish.
 
+> ![toppings & mix-ins](https://github.com/jhermann/ice-creamery/blob/main/assets/Toppings-Mixins-Montage.png?raw=true)
+
 **Toppings**
 
 Anything you sprinkle or drizzle on after spinning (sauces, syrups, extra crunch, fresh fruit).
@@ -141,6 +143,8 @@ Ninja Creami maintenance focuses on cleaning, proper use, and storage to avoid e
 
 ### Every-Use Cleaning
 Immediately after use, disassemble pint, lid, and paddle; wash in warm soapy water or top-rack of dishwasher (all removable parts are safe, avoid hot-dry modes). Wipe exterior and tip of the spindle with damp microfiber cloth — never submerge base. Dry fully to prevent residue buildup.
+
+See also [Regular Cleaning is Key](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#regular-cleaning-is-key).
 
 ### Damage Prevention
 Always level frozen surface (scrape bumps). Start with *Lite Ice Cream* cycle for easier spin; avoid hard/chunky bases or over-thawing that causes free-spinning. Watch first cycle for noises/unbalance, especially with new recipes.
