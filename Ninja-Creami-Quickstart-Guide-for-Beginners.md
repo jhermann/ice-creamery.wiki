@@ -21,6 +21,7 @@
   - [Every-Use Cleaning](#every-use-cleaning)
   - [Damage Prevention](#damage-prevention)
   - [Storage and Checks](#storage-and-checks)
+- [Further Reading](#further-reading)
 
 ## The General Creami Lifecycle
 
