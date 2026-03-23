@@ -1,3 +1,5 @@
+![Mindmap 'Creami Lab'](https://github.com/jhermann/ice-creamery/blob/main/assets/Mindmap-Creami-Lab-core.png?raw=true)
+
 **Contents**
 - [The General Creami Lifecycle](#the-general-creami-lifecycle)
   - [Base Preparation](#base-preparation)
@@ -149,3 +151,5 @@ Store dry in cool area; unplug when not in use. Monthly: Check spline/gear for r
 * [Creami Don'ts](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#creami-donts) (What to avoid)
 * [Essential Ingredients & Tools](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#essential-ingredients-tools)
 * More [Ingredients](https://jhermann.github.io/ice-creamery/info/recipe-guide/#ingredients)
+* [Ice Cream Calculators](https://jhermann.github.io/ice-creamery/info/web-resources/#ice-cream-calculators) allow you to formulates balanced recipes by computing fat, sugar, solids, and freezing point for optimal texture
+* Check out various [Resources on the Web](https://jhermann.github.io/ice-creamery/info/web-resources/)
