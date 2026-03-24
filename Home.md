@@ -12,14 +12,14 @@
 ## Knowledge Base
 
  * The [Info section](https://jhermann.github.io/ice-creamery/info/) of the web site.
+ * [[Ninja Creami Quickstart Guide for Beginners]]
  * [[Beginner's Guide to Scoopable Ice Cream]]
  * [[Beginner's Guide to Ice Cream Stabilizers]]
  * [[Beginner's Guide to Creamy Vegan Ice Cream]]
- * [[Professional Guide to Ice Cream Stabilization]]
  * [[How to Achieve Good Results, Consistently]]
+ * [[Professional Guide to Ice Cream Stabilization]]
  * [[Techniques for Creating Swirls in Ice Cream]]
  * [[Using Fiber in Ice Cream]]
  * [[Example for Modifying a Recipe Using an AI Chat]]
- * [[Ninja Creami Quickstart Guide for Beginners]]
  * [[Ninja Creami Ingredient Swapping Guide]]
  * [[CREAMi DELUXE NC501 Safety and Operation Guide]]
