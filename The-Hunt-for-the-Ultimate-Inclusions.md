@@ -122,7 +122,7 @@ Fresh fruit consists of up to 90% water. When added directly as a mix-in, these 
 The selection of mix-ins is a deliberate decision in balancing the five primary tastes and aromatic compounds. A well-designed pint follows specific pairing paradigms to either enhance a theme or create a dynamic sensory journey.
 
 ***
-*Illustration 3: The Advanced Flavor Hexagon*
+*Illustration 2: The Advanced Flavor Hexagon*
 
 ![Mix-in-flavor-harmony](https://github.com/jhermann/ice-creamery/blob/main/assets/Mix-in-flavor-harmony.png?raw=true)
 
@@ -171,7 +171,7 @@ Nuts, cookies, and cereal are highly porous. Over time, the "unfrozen water" in 
 * **Pre-Freezing:** Chilling mix-ins before adding them avoids warming up the base, which would otherwise trigger local melting and increase moisture migration.
 
 ***
-*Illustration 2: The Moisture Migration Barrier*
+*Illustration 3: The Moisture Migration Barrier*
 
 ![Mix-in-soggy-vs-crunchy](https://github.com/jhermann/ice-creamery/blob/main/assets/Mix-in-soggy-vs-crunchy.png?raw=true)
 
