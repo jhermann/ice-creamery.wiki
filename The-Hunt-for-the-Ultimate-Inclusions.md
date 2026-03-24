@@ -66,7 +66,7 @@ But practical experience suggests that a single central hole is often insufficie
 
 The paddle, even on the gentler Mix-In setting, exerts significant mechanical shear. This results in a "pulverization paradox" where delicate ingredients, such as cookies or cereal, are reduced to dust rather than remaining as distinct chunks. To maintain structural integrity, ingredients must be treated according to their mechanical hardness.
 
-|**Ingredient Class**|**Undesirable Result**|**Recommended Preparation**|
+|*Ingredient Class*|*Undesirable Result*|*Recommended Preparation*|
 |:-|:-|:-|
 |**Hard**|Remain intact; maintain large size|Chop to desired final size before adding|
 |**Soft**|Pulverized into crumbs/dust|Leave in 3x larger pieces than final desired size|
@@ -150,7 +150,7 @@ The frontier of flavor nowadays involves the integration of savory and umami ele
 * **Herbaceous Infusions:** Rosemary-infused olive oil mixed with vanilla, or lavender-blueberry swirls.
 * **Regional Pairings:** Drawing from global trends, such as the "Dubai Chocolate" trend (pistachio, dark chocolate, and kataifi pastry) or "Fruity Kunafa" (Middle Eastern pastry crunch with fresh fruit).
 
-|**Base Flavor**|**Complementary Mix-in**|**Contrasting Mix-in**|**Umami/Savory Twist**|
+|*Base Flavor*|*Complementary Mix-in*|*Contrasting Mix-in*|*Umami/Savory Twist*|
 |:-|:-|:-|:-|
 |**Vanilla**|White Chocolate Shards|Salted Pretzels|Balsamic Glaze Swirl|
 |**Chocolate**|Fudge Brownies|Tart Cherries|Chili Flakes/Miso|
@@ -214,7 +214,7 @@ The primary choice for "Protein Creami" enthusiasts. These prioritize texture ov
 
 ## Comprehensive Macro Comparison Table
 
-|**Inclusion**|**Serving (g)**|**Calories**|**Fat (g)**|**Sugar (g)**|**Cluster**|
+|*Inclusion*|*Serving (g)*|*Calories*|*Fat (g)*|*Sugar (g)*|*Cluster*|
 |:-|:-|:-|:-|:-|:-|
 |**PB Cups**|32|160|10|15|Decadent|
 |**Pecans**|28|196|20|1|Decadent|
@@ -273,7 +273,7 @@ Processing a pint with a "frozen hump" in the center is the leading cause of bro
 
 # Conclusion: The Integrated Approach to Creami Mastery
 
-Creating a premium-quality Ninja Creami pint is an exercise in managing both the checmistry and physics of ice cream science. If you design a recipe, view the "Mix-In" stage not as an afterthought, but as a critical step in recipe formulation.
+Creating a premium-quality Ninja Creami pint is an exercise in managing both the chemistry and physics of ice cream science. If you design a recipe, view the "Mix-In" stage not as an afterthought, but as a critical step in recipe formulation.
 
 By utilizing freezing point depression (through sweeteners, glycerin, and/or alcohol), creating hydrophobic barriers (through lipid-tempering), and special techniques like the triangular off-center well method, the "creamification" process transcends simple appliance operation and becomes an art.
 
