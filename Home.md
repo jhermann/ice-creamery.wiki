@@ -18,6 +18,7 @@
  * [[Beginner's Guide to Creamy Vegan Ice Cream]]
  * [[How to Achieve Good Results, Consistently]]
  * [[Professional Guide to Ice Cream Stabilization]]
+ * [[The Hunt for the Ultimate Inclusions]] (Mix-ins & Toppings)
  * [[Techniques for Creating Swirls in Ice Cream]]
  * [[Using Fiber in Ice Cream]]
  * [[Example for Modifying a Recipe Using an AI Chat]]
