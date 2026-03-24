@@ -43,7 +43,7 @@ The Ninja Creami's release to the home applicane market made it necessary to ret
 
 This unique mechanical approach introduces specific challenges regarding the integration of solid inclusions, known colloquially as "mix-ins." To achieve an optimal sensory experience, the home cook must go on a quest to become both a food chemist and a mechanical engineer, balancing the thermodynamics of freezing point depression with the mechanical shear of the Creami's paddle.
 
-This article provides show ways to master mix-ins and toppings, ensuring that every pint offers an enjoyable combination of flavor, texture, and stability.
+This article shows ways to master mix-ins and toppings, ensuring that every pint offers an enjoyable combination of flavor, texture, and stability.
 
 # Mechanics of the Mix-In Cycle
 
