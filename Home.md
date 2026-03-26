@@ -1,5 +1,7 @@
 # Welcome to the *Ice Creamery* wiki!
 
+![Teaser / Banner](info-graphics-teaser.png)
+
 ## Info Graphics
 
  * [The Ultimate Guide to Crafting Creami Delights](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/info-graphics.png)
