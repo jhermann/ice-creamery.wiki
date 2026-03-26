@@ -47,6 +47,9 @@ Serve immediately for soft-serve texture. For firmer scoops, level leftovers in 
 | High-Protein  | 2–12 hrs optional | Lite Ice Cream | 2–5 hrs |
 | Fiber-Focused  | 12–48 hrs fridge | Sorbet → Ice Cream | 4–6 hrs |
 
+***
+![Info graphic: 3 base methodologies](guide-base-methods.png)
+
 ### Standard Dairy Methodology
 Prepare a balanced base (28–33% solids, 11.5–12.5% sugars, 2.5% fat) with milk, cream, sugar, and stabilizers. Age in fridge 4–24 hours for creamier texture, freeze 24 hours, process on *Ice Cream*, respin with milk if needed, and refreeze leveled pint 2–4 hours for scoops.
 
@@ -57,9 +60,6 @@ Mix protein powder (e.g. chocolate peanut butter), almond milk, coconut cream, a
 
 ### Fiber-Focused (Clean-Label) Approach
 Incorporate 1–3% fibers (acacia for creaminess, citrus for binding, inulin for meltdown control) in low-fat bases. Age 12–48 hours in the fridge to hydrate fibers fully, freeze flat, process with *Sorbet* then *Ice Cream*, and refreeze 4–6 hours — best for palatable high-fiber everyday recipes.
-
-***
-![Info graphic: 3 base methodologies](guide-base-methods.png)
 
 ## Mix-ins and Toppings
 
@@ -111,6 +111,9 @@ Common Ninja Creami breakdowns stem from uneven loads, poor assembly, or wear on
 
 Here are some troubleshooting tips to fix common texture and machine issues. This guide draws from user forums, official tips, and recipe sites, emphasizing fixes for high-fiber/low-sugar bases.
 
+***
+![Info graphic: Troubleshooting](guide-troubleshooting.png)
+
 ### Texture Problems
 
 | **Issue** | **Quick Fix** | **Prevention** |
@@ -141,12 +144,12 @@ Error codes or loud motor: Consult manual, reassemble, or cool machine; persiste
 - Age bases 12-24 hrs in the fridge for fiber hydration and flavor development in your formulations.
 - Higher fats/emulsifiers for protein-heavy recipes; test small batches.
 
-***
-![Info graphic: Troubleshooting](guide-troubleshooting.png)
-
 ## Maintenance Tips
 
 Ninja Creami maintenance focuses on cleaning, proper use, and storage to avoid excessive wear, motor strain, and breakdowns common in high-use scenarios. Regular habits extend the lifespan beyond the limited warranty, especially for frequent recipe testing.
+
+***
+![Info graphic: Maintenance](guide-maintenance.png)
 
 ### Every-Use Cleaning
 Immediately after use, disassemble pint, lid, and paddle; wash in warm soapy water or top-rack of dishwasher (all removable parts are safe, avoid hot-dry modes). Wipe exterior and tip of the spindle with damp microfiber cloth — never submerge base. Dry fully to prevent residue buildup.
@@ -159,10 +162,10 @@ Always level frozen surface (scrape bumps). Start with *Lite Ice Cream* cycle fo
 ### Storage and Checks
 Store dry in cool area; unplug when not in use. Monthly: Check spline/gear for residue (clean if slippery), test magnet grip on blade. Use warranty for smoke/sparks/motor failure — often from uneven pints.
 
-***
-![Info graphic: Maintenance](guide-maintenance.png)
-
 ## Further Reading
+
+![further reading](further-reading.png)
+
 * [Creami Don'ts](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#creami-donts) (What to avoid)
 * [Essential Ingredients & Tools](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#essential-ingredients-tools)
 * More [Ingredients](https://jhermann.github.io/ice-creamery/info/recipe-guide/#ingredients)
