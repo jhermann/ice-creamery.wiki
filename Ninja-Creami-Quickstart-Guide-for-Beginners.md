@@ -58,6 +58,9 @@ Mix protein powder (e.g. chocolate peanut butter), almond milk, coconut cream, a
 ### Fiber-Focused (Clean-Label) Approach
 Incorporate 1–3% fibers (acacia for creaminess, citrus for binding, inulin for meltdown control) in low-fat bases. Age 12–48 hours in the fridge to hydrate fibers fully, freeze flat, process with *Sorbet* then *Ice Cream*, and refreeze 4–6 hours — best for palatable high-fiber everyday recipes.
 
+***
+![Info graphic: 3 base methodologies](guide-base-methods.png)
+
 ## Mix-ins and Toppings
 
 You add mix-ins *inside* the pint with the *Mix‑In* program, and toppings *on top* after spinning. Think of mix-ins as part of the ice cream matrix and toppings as the final garnish.
