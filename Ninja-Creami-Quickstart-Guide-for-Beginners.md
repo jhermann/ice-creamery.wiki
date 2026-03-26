@@ -141,6 +141,9 @@ Error codes or loud motor: Consult manual, reassemble, or cool machine; persiste
 - Age bases 12-24 hrs in the fridge for fiber hydration and flavor development in your formulations.
 - Higher fats/emulsifiers for protein-heavy recipes; test small batches.
 
+***
+![Info graphic: Troubleshooting](guide-troubleshooting.png)
+
 ## Maintenance Tips
 
 Ninja Creami maintenance focuses on cleaning, proper use, and storage to avoid excessive wear, motor strain, and breakdowns common in high-use scenarios. Regular habits extend the lifespan beyond the limited warranty, especially for frequent recipe testing.
@@ -155,6 +158,9 @@ Always level frozen surface (scrape bumps). Start with *Lite Ice Cream* cycle fo
 
 ### Storage and Checks
 Store dry in cool area; unplug when not in use. Monthly: Check spline/gear for residue (clean if slippery), test magnet grip on blade. Use warranty for smoke/sparks/motor failure — often from uneven pints.
+
+***
+![Info graphic: Maintenance](guide-maintenance.png)
 
 ## Further Reading
 * [Creami Don'ts](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#creami-donts) (What to avoid)
