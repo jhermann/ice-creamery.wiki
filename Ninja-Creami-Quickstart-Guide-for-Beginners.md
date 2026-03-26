@@ -79,7 +79,8 @@ Examples:
 - Dry, firm, chunky: chocolate chips, chopped chocolate bars, crushed cookies, nuts, candy pieces, pretzels, dry cereal, frozen fruit pieces.
 - *Size:* roughly chocolate-chip to small-walnut size so they distribute but don’t vanish.
 
-> ![toppings & mix-ins](https://github.com/jhermann/ice-creamery/blob/main/assets/Toppings-Mixins-Montage.png?raw=true)
+***
+![toppings & mix-ins](gallery-toppings+mix-ins.png)
 
 **Toppings**
 
