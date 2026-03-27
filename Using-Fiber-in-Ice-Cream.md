@@ -126,6 +126,8 @@ This is a low‑sugar, high‑protein dairy or plant base scaled for standard Ni
 
 ## References
 
+![References Banner](banner-references.png)
+
 - **Inulin studies:**
   - [Effect of inulin on the physicochemical properties, flow behavior and ...](https://pmc.ncbi.nlm.nih.gov/articles/PMC4190247/)
   - [Prebiotic ice cream without additives: The influence of degree of ...](https://www.sciencedirect.com/science/article/abs/pii/S0963996925016175)
