@@ -12,6 +12,9 @@
   - [Sample everyday base recipe (500 g mix, ~4 servings)](#sample-everyday-base-recipe-500-g-mix-4-servings)
 - [References](#references)
 
+***
+![Info graphic: Fibers](guide-fiber.png)
+
 ## Motivation and summary
 
 Fibers in ice cream deliver two advantages:
