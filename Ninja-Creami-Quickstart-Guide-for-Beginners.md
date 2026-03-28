@@ -166,6 +166,7 @@ Store dry in cool area; unplug when not in use. Monthly: Check spline/gear for r
 
 ![further reading](further-reading.png)
 
+* The [other posts in the wiki](https://github.com/jhermann/ice-creamery/wiki#knowledge-base), especially the beginner guides.
 * [Creami Don'ts](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#creami-donts) (What to avoid)
 * [Essential Ingredients & Tools](https://jhermann.github.io/ice-creamery/info/tips%2Btricks/#essential-ingredients-tools)
 * More [Ingredients](https://jhermann.github.io/ice-creamery/info/recipe-guide/#ingredients)
