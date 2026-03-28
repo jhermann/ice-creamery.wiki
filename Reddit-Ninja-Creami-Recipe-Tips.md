@@ -67,7 +67,9 @@ Beginners often over-correct for iciness by dumping in 2 or 3 grams of stabilize
 
 The pro-level secret lies in a synergistic hydrocolloid blend. Rather than using one gum in a high dose, combine them in a specific ratio:
 
-💡 **The 'Golden Ratio' (3:1):** 0.75g Guar Gum + 0.25g Xanthan Gum.
+>💡 **The 'Golden Ratio' (3:1)**
+> * 0.75g Guar Gum + 0.25g Xanthan Gum (standard pint)
+> * 1.2g + 0.4g for Deluxe tubs (24oz)
 
 Xanthan and Guar work together to control viscosity more effectively than either could alone. This blend allows the Guar to provide the heavy "body" of premium ice cream while the Xanthan provides the structural stability needed for the shave. This precision ensures a luxurious, store-bought texture without the gummy side effects.
 
