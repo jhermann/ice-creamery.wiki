@@ -44,6 +44,9 @@ The safer, engineer-approved alternative is to spin the pint as-is, then use a s
 
 > "Don't run under hot water unless you want to kill your machine... Heavy pint of ice cream spinning at high speed? Broken plastic and bent shaft." — *Zrocker04*
 
+***
+![Wall Scraping Technique](wall-scraping.png)
+
 ## 3. The Science of Solids: Why Almond Milk is Your Worst Enemy
 
 The secret to "creaminess" isn't the speed of the blade; it is the physical barrier provided by solids. When a base has too much "free water," those molecules migrate together to form large, jagged crystals. Solids like fats, proteins, and sugars interfere with this process, effectively getting in the way of crystal growth.

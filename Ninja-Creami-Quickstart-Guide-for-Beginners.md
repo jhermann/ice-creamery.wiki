@@ -36,6 +36,9 @@ Pour the base into a Creami pint up to the fill line, and freeze on a flat shelf
 ### Processing
 Remove the pint and do scrape test to ensure suitable consistency, install in the Creami, and select your processing mode. Re-spin as needed, for a smooth texture. Optionally run the sides under warm water *after* the 1st spin, and scrape-down the sides with a long and slim silicone spatula.
 
+***
+![Wall Scraping Technique](wall-scraping.png)
+
 ### Serving and Storage
 Serve immediately for soft-serve texture. For firmer scoops, level leftovers in the pint, and refreeze lid on 2–5 hours — add glycerin or fats beforehand for better scoopability without large ice crystals.
 
