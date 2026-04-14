@@ -40,7 +40,7 @@ Remove the pint and do scrape test to ensure suitable consistency, install in th
 ![Wall Scraping Technique](wall-scraping.png)
 
 ### Serving and Storage
-Serve immediately for soft-serve texture. For firmer scoops, level leftovers in the pint, and refreeze lid on 2–5 hours — add glycerin or fats beforehand for better scoopability without large ice crystals.
+Serve immediately for soft-serve texture. For firmer scoops, level leftovers in the pint, and refreeze with lid on for 2–5 hours — add functional ingredients like glycerin to the base for better scoopability without large ice crystals.
 
 ## Handling of Different Base Types
 
