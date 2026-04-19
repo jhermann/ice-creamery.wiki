@@ -9,6 +9,9 @@
 - [5. Putting It All Together: A Recipe Case Study](#5-putting-it-all-together-a-recipe-case-study)
 - [6. Your Path to Perfect Ice Cream](#6-your-path-to-perfect-ice-cream)
 
+----
+![info graphic](guide-scoopable.png)
+
 ## 1\. Introduction: The Magic of Creamy, Not Icy
 
 Have you ever wondered why homemade ice cream isn't just a solid, icy block of frozen milk? The difference between a creamy, delicious scoop and a hard, crystallized brick lies in the fascinating science of ice crystal formation. The secret to success is controlling those crystals.
