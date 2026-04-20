@@ -1,0 +1,9 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+		"window.title": "${activeEditorShort} • Wiki • jhermann's Ice Creamery",
+    }
