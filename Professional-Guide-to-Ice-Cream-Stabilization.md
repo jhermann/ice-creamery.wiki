@@ -16,6 +16,8 @@
   - [6.3 Troubleshooting Common Texture Failures](#63-troubleshooting-common-texture-failures)
 - [7 Conclusion: Key Principles for Consistent Success](#7-conclusion-key-principles-for-consistent-success)
 
+----
+![info-graphic](guide-stabilization.png)
 
 # 1 The Role and Importance of Stabilizers in Ice Cream Production
 
