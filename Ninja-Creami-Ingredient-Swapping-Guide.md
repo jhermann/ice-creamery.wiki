@@ -27,6 +27,9 @@ instead of brand names or buzzwords. What follows is a compact “swap map” fo
 
 It is recommended to use an [Ice Cream Calculator](https://jhermann.github.io/ice-creamery/info/web-resources/#ice-cream-calculators) before and after any changes, and monitor macros and other key metrics like PAC and POD for any larger unwanted changes.
 
+> ----
+> ![Ingredient tier lists for PAC, sweetness, and glycemic index](https://raw.githubusercontent.com/jhermann/ice-creamery/refs/heads/main/assets/ingredients-tier-lists.png)
+
 ## Milks and protein bases
 
 **Key idea:** Keep similar protein + fat + total solids; adjust with powder, cream, or fiber when switching.
