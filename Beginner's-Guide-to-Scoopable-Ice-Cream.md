@@ -54,7 +54,7 @@ To achieve these targets, specific ingredients with high anti-freezing power mus
 
 > *Key Ingredients for Lowering the Freezing Point*
 
-|Ingredient| FPDF/PAC |
+| *Ingredient* | *FPDF/PAC* |
 | ---: | :--- |
 |Ethanol (Alcohol)|7.4|
 |Salt|5.9|
@@ -76,7 +76,7 @@ Let's compare some of the common sweeteners used in many recipes.
 
 > *Sweeteners: Balancing Sweetness (POD) and Texture (FPDF)*
 
-|Sweetener|Sweetness Score (POD)|Anti-Freezing Power (FPDF)|
+| *Sweetener* | *Sweetness (POD)* | *Anti-Freeze (FPDF)* |
 | ---: | :--- | :--- |
 |Xylitol|100% (as sweet as sugar)|2.2|
 |Sucrose (Table Sugar)|100% (the baseline)|1.0|
