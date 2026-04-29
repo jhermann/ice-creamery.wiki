@@ -138,9 +138,10 @@ Post-refreeze not scoopable? Incorporate 1–3 tsp glycerin or more stabilizers 
 | Sparks/Burn | Unlevel load | Stop/inspect | Damage found |
 | No Power | Misalign | Reassemble | No green light
 
-Blinking lights or won't start: Unplug/replug, check paddle/lid alignment, try another outlet; ensure pint is fully frozen but still soft enough for processing. Stuck blade/pint: Warm under water, dry blade, avoid hard mix-ins pre-spin.
+- **Blinking lights or won't start**: Unplug/replug, check paddle/lid alignment, try another outlet; ensure pint is fully frozen but still soft enough for processing. Stuck blade/pint: Warm under water, dry blade, avoid hard mix-ins pre-spin.
+- **Error codes or loud motor**: Consult manual, reassemble, or cool machine; persistent issues need Ninja support. Powder balls: Compact down and respin without extra liquid first.
+- **Black, greasy, or metallic residue**: Finding black, greasy, or metallic residue when cleaning the spindle is a known issue, often caused by the food-grade lubricant escaping through the seal of the motor shaft. While the grease is technically food-safe, there are reports that Ninja support will replace machines with a faulty seal.
 
-Error codes or loud motor: Consult manual, reassemble, or cool machine; persistent issues need Ninja support. Powder balls: Compact down and respin without extra liquid first.
 
 ### Prevention Tips
 - Freeze at consistent -18°C or colder, flat even surface.
